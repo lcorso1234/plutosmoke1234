@@ -18,33 +18,23 @@ export default function SubscribeForm() {
       return;
     }
 
+    setStatus('loading');
+    setMessage('');
+
+    const subject = encodeURIComponent('Muse list request');
+    const body = encodeURIComponent(
+      `Add ${email} to the midnight muse dispatch.\n\nSent from geniusanonymous.org`
+    );
+
     try {
-      setStatus('loading');
-      setMessage('');
-
-      const response = await fetch('/api/subscribe', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ email }),
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data?.error || 'Something went wrong');
-      }
-
+      window.location.href = `mailto:lawrence@rumidesign.tech?subject=${subject}&body=${body}`;
       setStatus('success');
-      setMessage(data?.message || 'You are on the list.');
+      setMessage('Check your email client to finish the request.');
       setEmail('');
     } catch (error) {
-      console.error('Subscribe failed:', error);
+      console.error('Subscribe mailto fallback failed:', error);
       setStatus('error');
-      setMessage(
-        error instanceof Error ? error.message : 'Unable to subscribe right now.'
-      );
+      setMessage('Unable to open your email client. Please email Lawrence directly.');
     }
   };
 

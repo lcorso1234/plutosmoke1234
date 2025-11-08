@@ -3,7 +3,6 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { APIService, useAPIConnection } from '@/lib/api-service';
 
 interface NavigationProps {
   theme: 'pink' | 'yellow' | 'blue' | 'green' | 'purple';
@@ -121,71 +120,38 @@ export default function Navigation({ theme, leftIcon }: NavigationProps) {
   const [isTransitioning, setIsTransitioning] = useState(false);
   const pathname = usePathname();
   const router = useRouter();
-  const { connected: isApiConnected, loading: apiLoading } = useAPIConnection();
   const colors = themeColors[theme];
 
   // Share functionality with API integration
   const handleShare = async () => {
-    try {
-      const result = await APIService.shareContent(
-        'Pluto Smoke - Digital Creator & Developer',
-        'Check out Pluto Smoke\'s portfolio and blog about tech, creativity, and digital innovation.',
-        window.location.origin
-      );
+    const sharePayload = {
+      title: 'Pluto Smoke - Digital Creator & Developer',
+      text: 'Check out Pluto Smoke’s portfolio and muse log.',
+      url: window.location.origin,
+    };
 
-      if (result.success) {
-        if (result.method === 'native') {
-          // Native share was used (mobile devices) - no additional feedback needed
-          console.log('Content shared via native share API');
-        } else if (result.method === 'clipboard') {
-          // Fallback to clipboard - show user feedback
-          alert('Website URL copied to clipboard!');
-        }
-      } else {
-        // If API service fails, try direct native share as final fallback
-        if (navigator.share) {
-          await navigator.share({
-            title: 'Pluto Smoke - Digital Creator & Developer',
-            text: 'Check out Pluto Smoke\'s portfolio and blog about tech, creativity, and digital innovation.',
-            url: window.location.origin
-          });
-        } else {
-          // Final fallback to clipboard
-          await navigator.clipboard.writeText(window.location.origin);
-          alert('Website URL copied to clipboard!');
-        }
+    try {
+      if (navigator.share) {
+        await navigator.share(sharePayload);
+        return;
       }
+
+      if (navigator.clipboard) {
+        await navigator.clipboard.writeText(`${sharePayload.title}\n${sharePayload.text}\n${sharePayload.url}`);
+        alert('Link copied. Share the night vision anywhere.');
+        return;
+      }
+
+      alert(`Copy this link manually:\n${sharePayload.url}`);
     } catch (error) {
-      console.log('Sharing failed:', error);
-      // Final fallback for any errors
-      try {
-        await navigator.clipboard.writeText(window.location.origin);
-        alert('Website URL copied to clipboard!');
-      } catch (clipboardError) {
-        console.log('Clipboard access failed:', clipboardError);
-        // Show a more helpful message for mobile users
-        alert('Unable to share. Please copy this URL manually: ' + window.location.origin);
-      }
+      console.warn('Share failed, falling back to manual copy.', error);
+      alert(`Copy this link manually:\n${sharePayload.url}`);
     }
   };
 
-  // Security/Shield functionality with API connection status
-  const handleSecurity = async () => {
-    try {
-      // Log security check to backend
-      await APIService.testConnectivity({
-        action: 'security_check',
-        page: pathname,
-        timestamp: new Date().toISOString(),
-        api_connected: isApiConnected
-      });
-      
-      window.location.href = '/manifesto';
-    } catch (error) {
-      console.log('Security check logging failed:', error);
-      // Still navigate to manifesto even if logging fails
-      window.location.href = '/manifesto';
-    }
+  // Security/Shield functionality simply routes to the manifesto now that the site is fully static
+  const handleSecurity = () => {
+    window.location.href = '/manifesto';
   };
 
   // Glitch transition with random motivational quotes

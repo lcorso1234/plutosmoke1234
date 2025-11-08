@@ -16,8 +16,6 @@ const staticPaths = [
 const EXCLUDED_DYNAMIC_SLUGS = new Set([
   ...staticPaths.filter(Boolean),
   'admin',
-  'api',
-  'api-test',
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -8,7 +8,7 @@ interface PageProps {
 export async function generateStaticParams() {
   const pages = getPages();
   // Exclude pages that have dedicated static routes
-  const excludedSlugs = ['about', 'blog', 'connect', 'manifesto', 'portfolio', 'admin', 'api', 'api-test'];
+  const excludedSlugs = ['about', 'blog', 'connect', 'manifesto', 'portfolio', 'admin'];
   
   return Object.values(pages)
     .filter(page => page.published && !excludedSlugs.includes(page.slug))

@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteName = "Lawrence Corso • Pluto Smoke";
+const siteName = "Lawrence Corso • Larry Corso";
 const siteUrl = "https://geniusanonymous.org";
 const siteTitle =
   "Larry (Lawrence) Corso | Palos Park Development & Design Visionary";
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: "%s | Pluto Smoke",
+    template: "%s | Lawrence Corso",
   },
   description: siteDescription,
   keywords: [
     "Lawrence Corso",
     "Larry Corso",
-    "Pluto Smoke",
+    "Lawrence “Larry” Corso",
     "night-mode strategist",
     "night developer",
     "creative technologist",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     "Chicago Southland designer",
     "custom product design Palos Park",
     "portfolio",
-    "Pluto Smoke portfolio",
+    "Larry Corso portfolio",
   ],
   authors: [{ name: "Lawrence Corso", url: siteUrl }],
   creator: "Lawrence Corso",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
         url: "/marketing-logo.png",
         width: 1200,
         height: 630,
-        alt: "Pluto Smoke neon crest over a retro gradient background",
+        alt: "Lawrence “Larry” Corso neon crest over a retro gradient background",
       },
     ],
   },
@@ -127,16 +127,16 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               "name": "Lawrence Corso",
-              "alternateName": ["Larry Corso", "Pluto Smoke"],
+              "alternateName": ["Larry Corso", "Lawrence “Larry” Corso"],
               "url": siteUrl,
               "description": siteDescription,
               "jobTitle":
                 "Palos Park Development & Design Lead, Creative Technologist & Night-Mode Product Visionary",
               "brand": {
                 "@type": "Brand",
-                "name": "Pluto Smoke",
+                "name": "Lawrence Corso Studio",
                 "slogan":
-                  "Night-mode product visionary supporting the outcasts.",
+                  "Lawrence “Larry” Corso, night-mode product visionary supporting the outcasts.",
                 "url": siteUrl,
                 "logo": `${siteUrl}/logo.svg`,
               },
@@ -181,7 +181,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              "name": "Pluto Smoke Development & Design Studio",
+              "name": "Lawrence Corso Development & Design Studio",
               "image": `${siteUrl}/marketing-logo.png`,
               "url": siteUrl,
               "address": {

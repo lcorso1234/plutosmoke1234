@@ -97,7 +97,7 @@ export default function About() {
             </p>
           </div>
 
-          {/* Pluto Smoke Introduction */}
+          {/* Larry Corso Introduction */}
           <div className="bg-black/60 border border-purple-400/50 rounded-[24px] p-8 backdrop-blur-sm shadow-[0_0_50px_rgba(147,51,234,0.3)] flex flex-col lg:flex-row items-center gap-8">
             <div className="lg:w-1/3 flex justify-center">
               <div className="relative w-64 h-64 rounded-2xl overflow-hidden border-2 border-purple-400/50 shadow-[0_0_30px_rgba(147,51,234,0.5)]">

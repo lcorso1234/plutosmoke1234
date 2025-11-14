@@ -1,4 +1,4 @@
-# Pluto Smoke — Next.js media site
+# Lawrence “Larry” Corso — Next.js media site
 
 This repository contains a Next.js app (App Router) built with TypeScript and Tailwind CSS.
 
@@ -132,5 +132,5 @@ The `out/` folder contains the complete static site.
 ---
 
 _Built with 🖤 by Digital Genesis Collective_
-# PlutoSmoke46
-# plutosmoke1234
+# LawrenceCorso
+# LarryCorso

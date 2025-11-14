@@ -109,7 +109,7 @@ const themeColors = {
 
 const leftIconText = {
   pink: 'LOVE',
-  yellow: 'PLUTO',
+  yellow: 'LARRY',
   blue: 'TECH',
   green: 'BLOG',
   purple: 'SOUL',
@@ -125,8 +125,8 @@ export default function Navigation({ theme, leftIcon }: NavigationProps) {
   // Share functionality with API integration
   const handleShare = async () => {
     const sharePayload = {
-      title: 'Pluto Smoke - Digital Creator & Developer',
-      text: 'Check out Pluto Smoke’s portfolio and muse log.',
+      title: 'Larry Corso - Digital Creator & Developer',
+      text: 'Explore Larry & Lawrence Corso’s portfolio and muse log.',
       url: window.location.origin,
     };
 

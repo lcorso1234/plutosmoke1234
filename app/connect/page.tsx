@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "connect with Larry Corso",
     "Palos Park web development contact",
     "Palos Park design studio inquiry",
-    "Pluto Smoke contact",
+    "Larry Corso contact",
     "Earth homes collaborations",
     "support the outcasts",
     "crowdfunding strategist",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Connect with Lawrence Corso | Palos Park Development & Design",
     description:
-      "Reach Lawrence “Pluto Smoke” Corso for Palos Park development & design, Earth home visions, and underdog alliances.",
+      "Reach Lawrence “Larry” Corso for Palos Park development & design, Earth home visions, and underdog alliances.",
     url: "https://geniusanonymous.org/connect",
     type: "website",
   },
   twitter: {
     title: "Connect with Lawrence Corso | Palos Park Development & Design",
     description:
-      "Open a direct channel to Lawrence “Pluto Smoke” Corso in Palos Park for visionary development, design, and support for the outcasts.",
+      "Open a direct channel to Lawrence “Larry” Corso in Palos Park for visionary development, design, and support for the outcasts.",
     card: "summary_large_image",
   },
   alternates: {

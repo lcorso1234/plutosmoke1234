@@ -6,14 +6,14 @@ import EnhancedButton from "@/components/EnhancedButton";
 export const metadata: Metadata = {
   title: "Palos Park Development & Design Studio | Lawrence Corso",
   description:
-    "Lawrence “Larry” Corso (Pluto Smoke) leads a Palos Park, IL development and design studio delivering night-mode web builds, brand systems, and crowdfunding strategy for rebels and real estate visionaries.",
+    "Lawrence “Larry” Corso leads a Palos Park, IL development and design studio delivering night-mode web builds, brand systems, and crowdfunding strategy for rebels and real estate visionaries.",
   keywords: [
     "Palos Park development",
     "Palos Park design",
     "Palos Park web developer",
     "Lawrence Corso",
     "Larry Corso",
-    "Pluto Smoke",
+    "Lawrence “Larry” Corso",
     "night-mode strategist",
     "Earth homes visionary",
     "crowdfunding strategist",
@@ -23,14 +23,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Palos Park Development & Design Studio | Lawrence Corso",
     description:
-      "Discover how Lawrence “Pluto Smoke” Corso powers Palos Park development projects, Earth home ecosystems, underdog movements, and visionary crowdfunding campaigns from his nocturnal HQ.",
+      "Discover how Lawrence “Larry” Corso powers Palos Park development projects, Earth home ecosystems, underdog movements, and visionary crowdfunding campaigns from his nocturnal HQ.",
     url: "https://geniusanonymous.org/",
     type: "website",
   },
   twitter: {
     title: "Palos Park Development & Design Studio | Lawrence Corso",
     description:
-      "Lawrence “Pluto Smoke” Corso builds Palos Park-focused development and design systems for Earth homes, outcasts, and bold founders.",
+      "Lawrence “Larry” Corso builds Palos Park-focused development and design systems for Earth homes, outcasts, and bold founders.",
     card: "summary_large_image",
   },
   alternates: {
